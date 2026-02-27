@@ -1,0 +1,79 @@
+body {
+    margin: 0;
+    font-family: 'Courier New', monospace;
+    background: #0a0f1c;
+    color: #00f7ff;
+}
+
+.container {
+    padding: 30px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+h1 {
+    font-size: 2.5em;
+    color: #ff00ff;
+    text-shadow: 0 0 20px #ff00ff;
+}
+
+.subtitle {
+    color: #00f7ff;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #111827;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0, 255, 255, 0.2);
+}
+
+.full-width {
+    grid-column: span 2;
+}
+
+.gauge {
+    font-size: 3em;
+    text-align: center;
+    padding: 20px;
+}
+
+.threat {
+    font-size: 1.5em;
+}
+
+.panel {
+    background: #0f172a;
+    padding: 15px;
+    border-radius: 8px;
+    min-height: 80px;
+}
+
+#telemetryFeed {
+    max-height: 200px;
+    overflow-y: auto;
+    background: #0f172a;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 0.9em;
+}
+
+.high-risk {
+    animation: pulse 1s infinite;
+    color: #ff0000;
+}
+
+@keyframes pulse {
+    0% { text-shadow: 0 0 5px red; }
+    50% { text-shadow: 0 0 20px red; }
+    100% { text-shadow: 0 0 5px red; }
+}
